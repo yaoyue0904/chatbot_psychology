@@ -1,0 +1,4 @@
+mediapipe>=0.10.14
+Pillow>=10.0
+streamlit>=1.51
+streamlit-webrtc>=0.47.0
